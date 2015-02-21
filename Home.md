@@ -1,1 +1,11 @@
-Welcome to the manage-bills wiki!
+Welcome to the Wiki for my Third Year Project!
+
+Below are several links for you to navigate easily through my project and find out information on how my project progressed over the weeks and the research I gathered. This Wiki is intended to be a log to track my overall management of the project and how I overcome obstacles.
+
+### Introduction
+
+[Final Year Project: A PHP Web Application](https://github.com/Shebs72/manage-bills/wiki/Final-Year-Project:-A-PHP-Web-Application)
+
+### Meetings
+
+[Client Meeting 1 Gathering Requirements](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-1---Gathering-Requirements)
