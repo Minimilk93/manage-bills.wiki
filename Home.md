@@ -21,3 +21,5 @@ Below are several links for you to navigate easily through my project and find o
 [Client Meeting 6 Progress Meeting With Assessor](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-6-Progress-Meeting-With-Assessor)
 
 [Client Meeting 7 The Integration of the User Registration System](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-7--The-Integration-of-the-User-Registration-System)
+
+[Client Meeting 8 The Trip to Elder Studios](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-8-The-Trip-to-Elder-Studios)
