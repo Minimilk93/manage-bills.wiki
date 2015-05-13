@@ -19,3 +19,5 @@ Below are several links for you to navigate easily through my project and find o
 [Client Meeting 5 Sketches and Initial Feature Development](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-5-Sketches-and-Initial-Feature-Development)
 
 [Client Meeting 6 Progress Meeting With Assessor](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-6-Progress-Meeting-With-Assessor)
+
+[Client Meeting 7 The Integration of the User Registration System](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-7--The-Integration-of-the-User-Registration-System)
