@@ -1,4 +1,4 @@
-## Managing Bills in Shared Households: What requirements do we need?
+## Managing Bills in Shared Households: The Integration of the User Registration System
 
 Time: 9:30am
 
