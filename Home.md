@@ -15,3 +15,5 @@ Below are several links for you to navigate easily through my project and find o
 [Client Meeting 3 Laravel Results and the Beginning of Development](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-3-Laravel-Results-and-the-Beginning-of-Development)
 
 [Client Meeting 4 Development of an early system](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-4---Development-of-an-early-system)
+
+[Client Meeting 5 Sketches and Initial Feature Development](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-5-Sketches-and-Initial-Feature-Development)
