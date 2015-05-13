@@ -9,3 +9,4 @@ Below are several links for you to navigate easily through my project and find o
 ### Meetings
 
 [Client Meeting 1 Gathering Requirements](https://github.com/Shebs72/manage-bills/wiki/Client-Meeting-1---Gathering-Requirements)
+[Client Meeting 2 Background Research and the Laravel Suggestion](https://github.com/Shebs72/manage-bills/wiki/Meeting-2---Background-Research-and-the-Laravel-Suggestion)
