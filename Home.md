@@ -1,6 +1,6 @@
 Welcome to the Wiki for my Third Year Project!
 
-Below are several links for you to navigate easily through my project and find out information on how my project progressed over the weeks and the research I gathered. This Wiki is intended to be a log to track my overall management of the project and how I overcome obstacles.
+Below are several links for you to navigate easily through my project and find out information on how my project progressed over the weeks and the research I gathered. This Wiki is intended to be a log to track my overall management of the project and how I overcome obstacles. Meetings will be logged through writing notes on paper format and then logged within this Wiki to show product changes and client input.
 
 ### Introduction
 
